@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.dev
+.pytest_cache/
+.codex-test-logs/
+__pycache__/
+*.py[cod]
+artifacts/
+.venv/
+venv/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
